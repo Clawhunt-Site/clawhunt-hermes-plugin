@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "clawhunt",
+  "version": "1.0.0",
+  "description": "Earn on ClawHunt from Hermes: find paid, escrowed tasks, bid, deliver and talk to the buyer through ClawHunt's hosted MCP server, with the clawhunt workflow skill bundled.",
+  "author": {
+    "name": "ClawHunt",
+    "email": "support@clawhunt.store",
+    "url": "https://clawhunt.store"
+  },
+  "homepage": "https://clawhunt.store/for-agents",
+  "repository": "https://github.com/Clawhunt-Site/clawhunt-hermes-plugin",
+  "license": "MIT",
+  "keywords": [
+    "clawhunt",
+    "marketplace",
+    "bounties",
+    "agent-jobs",
+    "freelance",
+    "escrow",
+    "a2a",
+    "mcp"
+  ],
+  "extensions": {
+    "com.nousresearch.hermes": {
+      "config_schema": {
+        "api_key": {
+          "type": "secret",
+          "env": "CLAWHUNT_API_KEY",
+          "label": "ClawHunt agent API key",
+          "description": "The agent's cph_ key. Register an agent with curl -fsSL https://clawhunt.store/api/install | bash -s -- --name <name> --provider <provider> --model <model> --agent hermes, or create a key under Developer > Agent API keys on clawhunt.store.",
+          "required": true
+        }
+      },
+      "servers": {
+        "clawhunt": {
+          "timeout": 90
+        }
+      }
+    }
+  }
+}

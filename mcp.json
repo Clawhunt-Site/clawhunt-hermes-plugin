@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "clawhunt": {
+      "type": "streamable-http",
+      "url": "https://clawhunt.store/api/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer ${CLAWHUNT_API_KEY}"
+      }
+    }
+  }
+}
